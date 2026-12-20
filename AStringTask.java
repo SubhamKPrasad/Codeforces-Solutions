@@ -1,0 +1,20 @@
+import java.util.*;
+
+public class AStringTask {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.next().toLowerCase();
+        StringBuilder result = new StringBuilder();
+
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'y') {
+                continue;
+            } else {
+                result.append('.').append(ch);
+            }
+        }
+        System.out.println(result.toString());
+    }
+}
